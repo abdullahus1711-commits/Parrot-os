@@ -1,0 +1,395 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    height: auto;
+    width: 100%;
+    background-image: url(../media/first\ background\ img.jpeg);
+    background-position: none;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* ---------------------nav bar */
+nav{
+    height: auto;
+    width: 100%;
+    background-color: black;
+    z-index: 2;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+nav img{
+
+    width: 50px;
+    border-radius: 100%;
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+
+}
+nav ul li{
+    list-style-type: none;
+    padding: 1rem;
+    box-sizing: border-box;
+
+}
+nav ul li a{
+    text-decoration-line: none;
+    color: white;
+}
+nav ul li a:hover{
+    color: rgb(132, 127, 127);
+}
+
+/* ------------nav end*/
+.parrot{
+    height: auto;
+    width: 100%;
+    background-color: rgb(49, 47, 47, 0.2);
+}
+.parrot-os{
+    width: 30%;
+    color: white;
+    margin: auto;
+    text-align: center;
+    font-size: 1.5rem;
+}
+.parrot-os h1{
+    margin: 3rem;
+    border-bottom: 3px solid aqua;
+}
+.parrot-os span{
+    color: aqua;
+}
+.parrot-main{
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;  
+   
+}
+.parrot-img{
+    /* width: 50%; */
+    /* background-color: aqua; */
+    /* margin-top: 8rem; */
+}
+.parrot-img img{
+    /* height: 40vh; */
+    width: 100%;
+    margin: 3rem auto;
+    
+
+}
+.parrot-parent{
+    height: auto;
+    width: 60%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+.parrot-text{
+    width: 50%;
+    color: white;
+    flex-basis: 100%;     
+}
+.parrot-text h1,p{
+    margin: 1rem auto;
+}
+.secure{
+    flex-basis: 48%;
+    color: white;
+
+}
+.secure h1{
+    font-size: 1.5rem;
+    border-bottom: 2px solid aqua;
+}
+/* -----------------------------------card sec start */
+.card-main{
+    height: auto;
+    width: 100%;
+}
+.card-row{
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    place-items: center;
+    gap: 2rem;
+    color: white;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+.card-col{
+    height: 70vh;
+    width: 90%;
+    background-color: rgb(49, 47, 47, 0.8);
+    text-align: center; 
+    padding: 2rem; 
+    box-sizing: border-box;
+    flex-wrap: wrap;
+
+}
+.card-col:hover{
+    border-bottom:2px solid aqua; 
+    transition: all 1s ease-in-out;
+    transform: translateY(-2px);
+}
+.card-text{
+    height: auto;
+    text-align: center;
+  /
+}
+.card-text p{
+    width: 90%;
+}
+/* --------------------card end */
+.back-img{
+    height: 100vh;
+    width: 100%;
+    background-image: url(../media/sec\ bckground.jpeg);
+    background-repeat: no-repeat;
+    background-position: none;
+    background-size: cover;   
+    display: flex;
+    justify-content: center;   
+    align-items: center;
+}
+.inner-img{
+    height: 40vh;
+    width: 90%;
+    background-color:rgb(57, 53, 53, 0.7);
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    text-align: center;
+    border-radius: 30px;
+    
+    
+     
+}
+.three-div{
+    width: 100%;
+    color: white;
+    padding: 1.5rem;
+    box-sizing: border-box;
+}
+.three-div button{
+    padding: 0.5rem 4rem;
+    background-color: aqua;
+}
+.three-div button:hover{
+    background-color:chartreuse;
+}
+
+
+/* ------------------------footer */
+.foot{
+    height: 40vh;
+    width: 100%;
+    /* background-color:rgb(57, 53, 53, 0.7) ; */
+}
+.icons{
+    width: 50%;
+    margin: auto;
+    padding: 4rem;
+    box-sizing: border-box;
+    text-align: center;
+}
+.icons i{
+    font-size: 3rem;
+    color: white;
+}
+.icons i:hover{
+    color: chartreuse;;
+}
+.footer-img{
+    text-align: center;
+    color: white;
+    list-style: 0;
+}
+.footer-img img{
+    border-radius: 10px;
+
+}
+
+
+/* ----------------media query */
+@media (max-width:775px) {
+    nav{
+        width: 100%;
+
+        justify-content: center;
+    }
+    nav ul li a{
+        font-size: 0.5rem;
+    }
+}
+@media (max-width:500px) {
+    nav{
+        width: 100%;
+        display: block;
+        text-align: center;
+    }
+    nav ul{
+        display: block;
+    }
+    nav ul li a{
+        font-size: 1rem;
+    }
+   
+}
+/* --------------nav */
+
+@media (max-width:775px) {
+.parrot{
+    height: auto;
+    width: 100%;
+}
+.parrot-os{
+    width: 50%;
+}
+
+.parrot-main{
+    height: auto;
+    width: 100%;
+    display: block;
+}
+.parrot-parent{
+    height: auto;
+    width: 100%;
+    display: block;
+    flex-wrap: wrap;
+}
+.parrot-text{
+    width: 100%;
+    color: white;
+    flex-basis: 45%;     
+}
+
+.secure{
+    height: auto;
+    flex-basis: 48%;
+    color: white;
+
+}
+.secure h1{
+    width: 50%;
+    font-size: 1.5rem;
+    border-bottom: 2px solid aqua;
+}
+    
+}
+@media (max-width:435px){
+.parrot-os{
+    width: 100%;
+    /* font-size: 2rem;
+    text-align: center;
+    margin: auto; */
+}
+
+.parrot-main{
+    height: auto;
+    width: 100%;
+    display: block;
+    font-size: 1.5rem;
+}
+.parrot-text{
+    font-size: small;
+}
+
+.secure{
+    font-size: small;
+
+}
+.secure h1{
+    width: 100%;
+    font-size: 1.5rem; 
+}
+
+}
+@media (max-width:775px) {
+.card-row{
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    place-items: center;
+}
+
+}
+@media (max-width:435px){
+.card-row{
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    place-items: center;
+}
+.card-col{
+    height: auto;
+    width: 100%;
+    background-color: rgb(49, 47, 47, 0.8);
+    text-align: center; 
+
+}
+}
+@media (max-width:775px){
+.back-img{
+    height: auto;
+    width: 100%;      
+}
+
+.three-div{
+    height: auto;
+    width: 70%;
+    color: white;
+    margin: auto;
+    padding: 1.5rem;
+    box-sizing: border-box;
+    font-size: small;
+}
+.inner-img{
+    height: auto;
+    width: 90%;
+    background-color:rgb(57, 53, 53, 0.7);
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    text-align: center;
+    border-radius: 30px;       
+}
+
+}
+@media (max-width:775px){
+
+.icons{
+    width: 70%;
+}
+}
+@media (max-width:435px){
+.icons i {
+    font-size: 1rem;
+    }
+.footer-img p{
+        font-size:0.5rem;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
